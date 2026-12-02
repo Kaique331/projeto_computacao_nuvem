@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b6bsn3sxbphb5"]
+
+[ext_resource type="Script" uid="uid://bt87sklom2aj6" path="res://Objetos/Jogador/jogador.gd" id="1_rqu8g"]
+[ext_resource type="Texture2D" uid="uid://cfo1fpt5g51a3" path="res://Objetos/Jogador/nave.png" id="2_rqu8g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wmn2s"]
+size = Vector2(65.753426, 65.753426)
+
+[node name="Jogador" type="CharacterBody2D" unique_id=728586964]
+scale = Vector2(0.73, 0.73)
+collision_mask = 6
+script = ExtResource("1_rqu8g")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1922778523]
+scale = Vector2(3, 3)
+texture = ExtResource("2_rqu8g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=225661524]
+visibility_layer = 6
+position = Vector2(-1.3698632, -1.369863)
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_wmn2s")
+
+[node name="InicioLaser" type="Marker2D" parent="." unique_id=621816420]
+position = Vector2(0, -53.424656)
+
+[node name="TimerLaser" type="Timer" parent="." unique_id=998271383]
+wait_time = 0.7
+
+[connection signal="timeout" from="TimerLaser" to="." method="_on_timer_laser_timeout"]

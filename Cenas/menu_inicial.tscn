@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://dynxumqsps8im"]
+
+[ext_resource type="FontFile" uid="uid://c6to718po22wc" path="res://BoldPixels.ttf" id="1_4ahfv"]
+[ext_resource type="Script" uid="uid://cllsi8qgqt6ea" path="res://Cenas/menu_inicial.gd" id="1_v5lwh"]
+[ext_resource type="Texture2D" uid="uid://cfo1fpt5g51a3" path="res://Objetos/Jogador/nave.png" id="2_21lpp"]
+[ext_resource type="Texture2D" uid="uid://dabnc0njiu3sk" path="res://Objetos/Tiro/tiro.png" id="3_v5lwh"]
+[ext_resource type="Texture2D" uid="uid://bpxvwdy21tbar" path="res://Objetos/Meteoro/meteoro.png" id="4_o78ah"]
+
+[node name="menu_inicial" type="Control" unique_id=1593373929]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v5lwh")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1084007365]
+layout_mode = 0
+offset_right = 1275.0
+offset_bottom = 720.0
+color = Color(0.12941177, 0.07450981, 0.2627451, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1998766858]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1348274873]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 2)
+
+[node name="Jogar" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1305176162]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_4ahfv")
+theme_override_font_sizes/font_size = 50
+text = "jogar"
+
+[node name="Tutorial" type="Button" parent="CenterContainer/VBoxContainer" unique_id=99065739]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_4ahfv")
+theme_override_font_sizes/font_size = 50
+text = "tutorial"
+
+[node name="Teste" type="LinkButton" parent="CenterContainer/VBoxContainer" unique_id=2107031390]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_4ahfv")
+theme_override_font_sizes/font_size = 50
+text = "teste"
+underline = 2
+uri = "https://www.youtube.com/watch?v=9NcPvmk4vfo"
+
+[node name="Label" type="Label" parent="." unique_id=650502395]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -109.0
+offset_top = 35.0
+offset_right = 105.0
+offset_bottom = 98.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_4ahfv")
+theme_override_font_sizes/font_size = 70
+text = "navinha"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2023189042]
+position = Vector2(1007.99994, 599.99994)
+rotation = -1.5707964
+scale = Vector2(6.4166665, 6.7916665)
+texture = ExtResource("2_21lpp")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1306245827]
+position = Vector2(752, 590)
+rotation = -1.5707964
+scale = Vector2(5.7, 4.7999997)
+texture = ExtResource("3_v5lwh")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=2139284182]
+position = Vector2(304, 573.99994)
+scale = Vector2(4.53125, 4.625)
+texture = ExtResource("4_o78ah")

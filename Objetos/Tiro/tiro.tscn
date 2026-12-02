@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://m32lcd2mc8v8"]
+
+[ext_resource type="Texture2D" uid="uid://dabnc0njiu3sk" path="res://Objetos/Tiro/tiro.png" id="1_gjvu3"]
+[ext_resource type="Script" uid="uid://b7fgx0vaq284p" path="res://Objetos/Tiro/tiro.gd" id="1_ypk4t"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wmn2s"]
+radius = 3.0
+height = 28.0
+
+[node name="Tiro" type="Area2D" unique_id=1589209045]
+visibility_layer = 2
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("1_ypk4t")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=832880245]
+scale = Vector2(2, 2)
+texture = ExtResource("1_gjvu3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1854468390]
+light_mask = 8
+visibility_layer = 2
+shape = SubResource("CapsuleShape2D_wmn2s")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://r1pr0a4lybct"]
+
+[ext_resource type="Script" uid="uid://dk32px5gnc53e" path="res://Cenas/ui.gd" id="1_c1k4c"]
+[ext_resource type="FontFile" uid="uid://c6to718po22wc" path="res://BoldPixels.ttf" id="1_icksj"]
+
+[node name="UI" type="CanvasLayer" unique_id=368701641 groups=["ui"]]
+script = ExtResource("1_c1k4c")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1187535510]
+offset_left = 809.0
+offset_top = 12.0
+offset_right = 913.0
+offset_bottom = 74.0
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 7
+
+[node name="pontuacao" type="Label" parent="MarginContainer" unique_id=579231188]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1_icksj")
+theme_override_font_sizes/font_size = 50
+text = "pontuação: "
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=169646371]
+offset_left = 156.0
+offset_top = 19.0
+offset_right = 258.0
+offset_bottom = 59.0
+
+[node name="vida" type="Label" parent="MarginContainer2" unique_id=1578999717]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_icksj")
+theme_override_font_sizes/font_size = 50
+text = "vida: "

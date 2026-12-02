@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bewey61s0a34m"]
+
+[ext_resource type="PackedScene" uid="uid://b6bsn3sxbphb5" path="res://Objetos/Jogador/jogador.tscn" id="1_36yle"]
+[ext_resource type="Script" uid="uid://dg7xkxhnh6pvj" path="res://Cenas/level.gd" id="1_fl2wj"]
+[ext_resource type="Texture2D" uid="uid://w2ov20jaqpxu" path="res://Cenas/fundo.png" id="2_0udtf"]
+[ext_resource type="PackedScene" uid="uid://r1pr0a4lybct" path="res://Cenas/ui.tscn" id="4_0udtf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wmn2s"]
+size = Vector2(20, 732)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nevqg"]
+size = Vector2(1307, 20)
+
+[node name="Level" type="Node2D" unique_id=1825649784]
+script = ExtResource("1_fl2wj")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=883126742]
+position = Vector2(637.99994, 362.50006)
+scale = Vector2(1.2949219, 1.1736112)
+texture = ExtResource("2_0udtf")
+
+[node name="Jogador" parent="." unique_id=1214458202 instance=ExtResource("1_36yle")]
+position = Vector2(632.00006, 374)
+
+[node name="Borda" type="Node" parent="." unique_id=1461425108]
+
+[node name="Area" type="StaticBody2D" parent="Borda" unique_id=926894283]
+collision_layer = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borda/Area" unique_id=1699098684]
+light_mask = 4
+position = Vector2(0, 356)
+shape = SubResource("RectangleShape2D_wmn2s")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borda/Area" unique_id=1296783846]
+light_mask = 4
+position = Vector2(1288, 360)
+shape = SubResource("RectangleShape2D_wmn2s")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Borda/Area" unique_id=1086107849]
+light_mask = 4
+position = Vector2(643.5, 0)
+shape = SubResource("RectangleShape2D_nevqg")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Borda/Area" unique_id=801605662]
+light_mask = 4
+position = Vector2(642, 723)
+shape = SubResource("RectangleShape2D_nevqg")
+
+[node name="Timer_meteoro" type="Timer" parent="." unique_id=1741899522]
+autostart = true
+
+[node name="Meteoros" type="Node2D" parent="." unique_id=428160160]
+
+[node name="Tiros" type="Node2D" parent="." unique_id=1325686414]
+position = Vector2(0, 2)
+
+[node name="UI" parent="." unique_id=368701641 instance=ExtResource("4_0udtf")]
+
+[connection signal="laser" from="Jogador" to="." method="_on_jogador_laser"]
+[connection signal="timeout" from="Timer_meteoro" to="." method="_on_timer_timeout"]

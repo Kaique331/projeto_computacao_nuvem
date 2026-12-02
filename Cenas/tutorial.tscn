@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cl4bksvgrx8mt"]
+
+[ext_resource type="Script" uid="uid://hbirc11qkv40" path="res://Cenas/tutorial.gd" id="1_e3bl8"]
+[ext_resource type="FontFile" uid="uid://c6to718po22wc" path="res://BoldPixels.ttf" id="2_hk3ng"]
+[ext_resource type="Texture2D" uid="uid://cfo1fpt5g51a3" path="res://Objetos/Jogador/nave.png" id="3_x7rsr"]
+[ext_resource type="Texture2D" uid="uid://bpxvwdy21tbar" path="res://Objetos/Meteoro/meteoro.png" id="4_3hjn2"]
+
+[node name="Tutorial" type="Control" unique_id=761032610]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e3bl8")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1889661040]
+layout_mode = 0
+offset_right = 1277.0
+offset_bottom = 718.0
+color = Color(0.17252114, 0.19568065, 0.33374348, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1888634538]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -25.0
+offset_right = 20.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=611445159]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=931868126]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hk3ng")
+theme_override_font_sizes/font_size = 60
+text = "W: nave sobe
+S: nave desce
+A: nave vai pra esquerda
+D: nave vai pra direita
+botão esquerdo mouse: nave ataca"
+horizontal_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1316183981]
+position = Vector2(183, 169)
+rotation = 0.6702064
+scale = Vector2(5, 5)
+texture = ExtResource("3_x7rsr")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2144597303]
+position = Vector2(1119, 114.00003)
+scale = Vector2(5, 5)
+texture = ExtResource("4_3hjn2")
+
+[node name="Voltar" type="Button" parent="." unique_id=1527458715]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 617.0
+offset_right = 885.0
+offset_bottom = 670.0
+theme_override_fonts/font = ExtResource("2_hk3ng")
+theme_override_font_sizes/font_size = 50
+text = "voltar ao menu inicial"
