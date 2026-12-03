@@ -11,3 +11,4 @@ conceitos:
   armazenamento na nuvem - o código está disponibilizado no github;
   github actions - publica a aplicação na web sempre que há mudanças na aplicação;
   
+resultado: um jogo rodando no navegador;
